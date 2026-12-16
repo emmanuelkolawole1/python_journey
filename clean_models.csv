@@ -1,0 +1,5 @@
+provider,model,cost
+Google,gemini-1-5-flash,0.08
+Meta,llama-3-3,0.2
+OpenAI,gpt-4o,2.5
+Anthropic,claude-3-5-sonnet,3.0

@@ -1,0 +1,5 @@
+model_info,cost
+"OpenAI, gpt-4o",2.50
+"Anthropic, claude-3-5-sonnet",3.00
+"Google, gemini-1-5-flash",0.08
+"Meta, llama-3-3",0.20
